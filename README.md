@@ -207,7 +207,6 @@ Execute the program using runserver command.
 
 ```
 # OUTPUT:
-## OUTPUT
 
 ![Timetable Output](output/Screenshot%202026-12-03%20212935.png)
 # RESULT:
